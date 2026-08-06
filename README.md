@@ -229,8 +229,6 @@ http://localhost/Gems-Bazar/indext.php
 ![Payment](images/payment.png)
 ```
 
----
-
 ## Future Improvements
 
 * Password hashing using `password_hash()`
