@@ -227,7 +227,8 @@ http://localhost/Gems-Bazar/indext.php
 
 ### Online Payment
 ![Payment](images/payment.png)
-```
+
+---
 
 ## Future Improvements
 
@@ -243,7 +244,6 @@ http://localhost/Gems-Bazar/indext.php
 * Order history
 * Inventory management
 
----
 
 ## Known Limitations
 
