@@ -195,38 +195,38 @@ http://localhost/Gems-Bazar/indext.php
 ## Screenshots
 
 ### Home Page
-![Home Page](images/home.png)
+![Home Page](data/home-page.png)
 
 ### Latest Gemstones
-![Latest Gemstones](images/latest-gemstones.png)
+![Latest Gemstones](data/latest-gemstones.png)
 
 ### Product Categories
-![Raw Gems](images/raw-gems.png)
+![Raw Gems](data/raw-gems.png)
 
-![Cutting Gems](images/cutting-gems.png)
+![Cutting Gems](data/cutting-gems.png)
 
-![Dry Fruits](images/dry-fruits.png)
+![Dry Fruits](data/dry-fruits.png)
 
 ### Login
-![Login](images/login.png)
+![Login](data/login.png)
 
 ### Registration
-![Sign Up](images/signup.png)
+![Sign Up](data/signup.png)
 
 ### Contact Us
-![Contact](images/contact.png)
+![Contact](data/contact.png)
 
 ### Admin Dashboard
-![Admin](images/admin-dashboard.png)
+![Admin](data/admin-dashboard.png)
 
 ### Shopping Cart
-![Cart](images/cart.png)
+![Cart](data/cart.png)
 
 ### Checkout
-![Checkout](images/order.png)
+![Checkout](data/order.png)
 
 ### Online Payment
-![Payment](images/payment.png)
+![Payment](data/payment.png)
 
 ---
 
